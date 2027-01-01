@@ -95,7 +95,7 @@ Default world-state list (flag-only refuse): `Flea Games`, `Flea Games Pre`. Ext
 
 ```sh
 git clone <repo>
-# Optional: SilksongPath.props with your install path for post-build copy
+# Optional: copy SilksongPath.props.example to SilksongPath.props for post-build copy
 dotnet build -c Release
 ```
 
@@ -127,3 +127,10 @@ Issues and PRs welcome. Target `main`. Test in-game; check `BepInEx/LogOutput.lo
 ## Thanks
 
 TheMythical2046 for the original request, quest research, and testing.
+
+## License
+
+Copyright (c) 2026 DatUub  
+Licensed under the [EUPL-1.2](LICENSE) — source code is available at https://github.com/DatUub/Silksong.QuestMod.
+
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party dependency licenses and game-asset notices.

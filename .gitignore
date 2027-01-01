@@ -8,8 +8,17 @@ dumps/
 SilksongPath.props
 thunderstore/temp/
 thunderstore/dist/
-.agent/TODO.md
+.agent/
+.agent-digest-*.md
+.qm-scripts/
 C:
+
+# local secrets / signing keys
+.env
+*.env
+*.key
+*.pfx
+*.snk
 
 # host-local only (never package / never push)
 GUI/QuestGUI.G*.cs
