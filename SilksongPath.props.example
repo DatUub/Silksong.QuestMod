@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Copy this file to SilksongPath.props and set your Silksong install or mod profile folder for post-build copy -->
+    <SilksongFolder></SilksongFolder>
+  </PropertyGroup>
+</Project>

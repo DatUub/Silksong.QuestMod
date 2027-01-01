@@ -69,6 +69,7 @@
           <ThunderstoreBinaries Include="$(TargetPath)" />
         </ItemGroup>
         <Copy SourceFiles="@(ThunderstoreBinaries)" DestinationFolder="$(ThunderstoreDir)/temp/plugins/QuestMod" />
+        <Copy SourceFiles="LICENSE;THIRD_PARTY_NOTICES.md" DestinationFolder="$(ThunderstoreDir)/temp" />
       <Exec Command="dotnet tool restore" />
       <Exec Command="dotnet tcli build --config-path &quot;$(ThunderstoreDir)/thunderstore.toml&quot; --package-name &quot;$(AssemblyTitle)&quot; --package-version $(Version)" />
   </Target>
