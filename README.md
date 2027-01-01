@@ -4,6 +4,9 @@ BepInEx mod for Hollow Knight: Silksong. **F9** opens a panel for managing quest
 
 **Current release: v2.2.0**
 
+> [!WARNING]
+> **DLC compatibility (*Sea of Sorrow*):** I am still playing through the DLC and have not updated QuestMod for it yet. Expect missing DLC wishes or compatibility issues on v2.2.0 — I will update the mod for the DLC once I finish playing through it.
+
 ## What it does
 
 - **All Wishes Mode** (Tools): Disabled (vanilla), **Adjusted** (recommended — opens wishes but keeps chain order, exclusions, and edge-case patches), Pure (raw, no checks; Advanced only). See [docs/AllWishesModes.md](docs/AllWishesModes.md).
