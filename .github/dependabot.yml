@@ -4,14 +4,19 @@ updates:
   - package-ecosystem: "nuget"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "weekly"
+      day: "monday"
       time: "04:00"
       timezone: "America/New_York"
     open-pull-requests-limit: 10
+    cooldown:
+      default-days: 3
     groups:
       silksong-packages:
         patterns:
           - "Silksong.*"
+        exclude-patterns:
+          - "Silksong.GameLibs"
       bepinex-packages:
         patterns:
           - "BepInEx.*"
@@ -21,6 +26,13 @@ updates:
           - "System.*"
           - "Microsoft.*"
     ignore:
+      # Keep aligned with Silksong game / GameLibs (6000.5+ breaks GetInstanceID)
+      - dependency-name: "UnityEngine.Modules"
+      # Silksong uses BepInEx 5; block major bumps to BepInEx 6
+      - dependency-name: "BepInEx.Core"
+        update-types:
+          - "version-update:semver-major"
+      # Pinned by BepInEx 5 runtime
       - dependency-name: "HarmonyX"
       - dependency-name: "MonoMod.*"
 
@@ -28,7 +40,14 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "weekly"
+      day: "monday"
       time: "04:00"
       timezone: "America/New_York"
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions:
+        patterns:
+          - "*"
